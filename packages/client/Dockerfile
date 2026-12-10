@@ -1,5 +1,5 @@
 ARG  BRANCH=develop
-FROM ghcr.io/opencrvs/ocrvs-base:${BRANCH}
+FROM ghcr.io/mdminhaj88/ocrvs-base:${BRANCH}
 
 USER node
 
